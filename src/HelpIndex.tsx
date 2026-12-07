@@ -5,13 +5,13 @@ const ARTICLES = [
     href: "/help/delete-account/",
     title: "Delete Your Fila Account",
     summary:
-      "Permanently delete your Fila account and all associated data from within the app.",
+      "Permanently delete your Fila account and all of its data from within the app.",
   },
   {
     href: "/help/delete-records/",
     title: "Delete Individual Records and Data in Fila",
     summary:
-      "Remove a single health record, or individual pieces of health data, without deleting your whole account.",
+      "Remove a single health record, or one entry in your chart, without deleting your whole account.",
   },
 ];
 

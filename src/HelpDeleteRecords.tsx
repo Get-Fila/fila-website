@@ -36,74 +36,70 @@ const tdLabel: React.CSSProperties = {
   whiteSpace: "nowrap",
 };
 
+// Every row but Test results is deleted the same way: open the Chart section,
+// tap the entry, then Delete in the ⋮ menu (see "Delete one entry").
 const ROWS: { data: string; where: React.ReactNode }[] = [
   {
-    data: "Conditions",
+    data: "Conditions & treatments",
     where: (
       <>
-        Health History → Conditions tab. Tap the entry&rsquo;s trash icon and
-        confirm.
+        Chart → <strong>Conditions &amp; Treatments</strong>. This includes
+        allergies, surgeries and vaccinations.
+      </>
+    ),
+  },
+  {
+    data: "Medications & supplements",
+    where: (
+      <>
+        Chart → <strong>Medications</strong>. If you&rsquo;re still taking it,
+        Fila asks whether you stopped taking it: tap{" "}
+        <strong>Discontinue</strong> to keep it in your history as a past
+        medication, or <strong>Delete</strong> to remove it.
       </>
     ),
   },
   {
     data: "Family history",
-    where: <>Health History → Family History tab. Tap the trash icon and confirm.</>,
-  },
-  {
-    data: "Medications & supplements",
-    where: <>Health History → Medications tab. Tap the trash icon on the entry.</>,
-  },
-  {
-    data: "Vitals",
-    where: <>Health History → Test Results. Tap the trash icon next to the reading.</>,
-  },
-  {
-    data: "Imaging studies",
-    where: <>Health History → Test Results. Tap the trash icon on the study.</>,
-  },
-  {
-    data: "Lab results",
     where: (
       <>
-        Health History → Test Results. Only labs you added manually have a trash
-        icon. A lab result that was extracted from an uploaded record cannot be
-        deleted on its own — remove it by deleting its source record (above)
-        with &ldquo;Also delete extracted data&rdquo; checked.
+        Chart → <strong>Family History</strong>.
       </>
     ),
   },
   {
     data: "Appointments",
-    where: <>Appointments. Open the appointment or tap its trash icon, then confirm.</>,
-  },
-  {
-    data: "Providers",
     where: (
       <>
-        Provider Directory. Select the provider and tap <strong>Remove</strong>.
-        A provider that Fila created automatically from a record is deleted when
-        you remove the last record linked to it with &ldquo;Also delete
-        extracted data&rdquo; checked; a provider you added yourself stays until
-        you remove it here.
+        Chart → <strong>Appointments</strong>.
       </>
     ),
   },
   {
-    data: "AI health reports",
+    data: "Care team members",
     where: (
       <>
-        Health Intelligence. Open the report, tap the trash icon, and confirm.
-        This is permanent.
+        Chart → <strong>Care Team</strong>. Their records stay in your chart. A
+        provider with appointments can&rsquo;t be deleted, because every
+        appointment needs a provider; Fila offers to archive them instead.
       </>
     ),
   },
   {
-    data: "Share links",
+    data: "Reports",
     where: (
       <>
-        Records → Share. Tap <strong>Revoke</strong> next to a link. Anyone
-        holding that link loses access immediately.
+        Chart → <strong>Reports</strong>.
+      </>
+    ),
+  },
+  {
+    data: "Test results",
+    where: (
+      <>
+        Lab results, vitals and imaging can&rsquo;t be deleted one at a time.
+        They&rsquo;re removed when you delete the record they came from with{" "}
+        <strong>Delete record and data</strong> (above).
       </>
     ),
   },
@@ -116,71 +112,66 @@ export function HelpDeleteRecords() {
       <p style={lede}>
         You don&rsquo;t have to delete your whole account to remove information
         from Fila. You can delete an individual health record, and you can
-        delete individual pieces of health data (a single lab result,
-        medication, condition, appointment, and so on). Deletions are permanent.
+        delete individual entries in your chart (a medication, condition,
+        appointment, report and so on). Deletions are permanent.
       </p>
 
       <h2 style={sectionTitle}>Delete a health record</h2>
       <p style={body}>
         A record is a document you uploaded, such as a lab report or visit
-        summary. When you upload a record, Fila also extracts structured data
-        from it — lab results, vitals, imaging studies, conditions, medications,
-        and providers.
-      </p>
-
-      <p style={{ ...body, fontWeight: 400, margin: "0 0 8px" }}>
-        To delete one record:
+        summary. When you upload a record, Fila also reads health information
+        from it: test results, conditions, medications, imaging, and providers.
       </p>
       <ol style={steps}>
         <li>
-          Open Fila and go to <strong>Records</strong>.
+          Open Fila and tap <strong>Chart</strong> at the bottom of the screen.
         </li>
-        <li>Find the record and tap the trash icon on its row.</li>
         <li>
-          In the confirmation dialog, decide what to remove using the &ldquo;Also
-          delete extracted data&rdquo; checkbox:
+          Tap <strong>Records</strong>, then tap the record you want to delete.
+        </li>
+        <li>
+          Tap the ⋮ menu at the top right, then tap <strong>Delete</strong>.
+        </li>
+        <li>
+          Choose what to remove:
           <ul style={{ ...list, margin: "8px 0 0" }}>
             <li>
-              <strong>Checked</strong> — deletes the document and the labs,
-              conditions, medications, imaging, vitals, and auto‑created
-              providers that came from it.
+              <strong>Delete record only</strong> deletes the document.
+              Anything already read from it stays in your chart.
             </li>
             <li>
-              <strong>Unchecked</strong> — deletes only the document. Anything
-              already extracted from it stays in your health history.
+              <strong>Delete record and data</strong> deletes the document and
+              the test results, conditions, medications and imaging that came
+              from it, along with any provider Fila added from it that
+              isn&rsquo;t linked to another record.
             </li>
           </ul>
         </li>
-        <li>
-          Tap <strong>Delete</strong>.
-        </li>
       </ol>
-      <p style={note}>
-        A &ldquo;Record deleted&rdquo; message with an <strong>Undo</strong>{" "}
-        button appears for about 5 seconds. The record is not actually removed
-        until that window passes — tap <strong>Undo</strong> to cancel.
-      </p>
 
-      <p style={{ ...body, fontWeight: 400, margin: "0 0 8px" }}>
-        To delete several records at once:
+      <h2 style={sectionTitle}>Delete one entry in your chart</h2>
+      <p style={body}>
+        Deleting an entry removes only that entry. The record it came from and
+        other entries stay in place. To delete one:
       </p>
       <ol style={steps}>
         <li>
-          On the Records page, tap the checkbox icon on each record you want to
-          remove (or use <strong>Select all</strong>).
+          Open Fila and tap <strong>Chart</strong> at the bottom of the screen.
         </li>
-        <li>In the action bar that appears, tap the trash icon.</li>
+        <li>Tap the section the entry is in (see the table below).</li>
+        <li>Tap the entry to open it.</li>
         <li>
-          Choose whether to also delete extracted data, then tap{" "}
-          <strong>Delete all</strong>.
+          Tap the ⋮ menu at the top right, then tap <strong>Delete</strong>.
+        </li>
+        <li>
+          Tap <strong>Delete</strong> again to confirm.
         </li>
       </ol>
-
-      <h2 style={sectionTitle}>Delete an individual piece of health data</h2>
-      <p style={body}>
-        Each type of data is managed on its own screen. Deleting an entry here
-        removes only that entry — related entries and the source record are left
-        in place.
+      <p style={note}>
+        Conditions, treatments, medications and family history also open from
+        the <strong>History</strong> tab. If an entry came from one of your
+        records, deleting it also stops Fila from adding it back the next time
+        your records are read.
       </p>
 
       <div style={{ overflowX: "auto", margin: "0 0 18px" }}>
@@ -194,7 +185,7 @@ export function HelpDeleteRecords() {
           <thead>
             <tr>
               <th style={th}>Data</th>
-              <th style={th}>Where to delete it</th>
+              <th style={th}>Where to find it</th>
             </tr>
           </thead>
           <tbody>
@@ -209,9 +200,14 @@ export function HelpDeleteRecords() {
       </div>
 
       <p style={note}>
-        Apart from deleting records on the Records page, single‑entry deletions
-        take effect immediately and have no undo, so make sure you have the
-        right entry selected before you confirm.
+        Deletions take effect immediately and can&rsquo;t be undone, so make
+        sure you have the right entry open before you confirm.
+      </p>
+
+      <h2 style={sectionTitle}>Links you shared to a report</h2>
+      <p style={body}>
+        A link you shared to a report opens a PDF of it for 7 days, then stops
+        working. Deleting your account turns off every link straight away.
       </p>
     </HelpLayout>
   );
