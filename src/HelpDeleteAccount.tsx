@@ -8,16 +8,24 @@ import {
   steps,
 } from "./HelpLayout";
 
+const platformTitle: React.CSSProperties = {
+  ...body,
+  fontWeight: 400,
+  color: "#102a45",
+  margin: "0 0 8px",
+};
+
 export function HelpDeleteAccount() {
   return (
     <HelpLayout>
       <h1 style={h1}>Delete Your Fila Account</h1>
       <p style={lede}>
         You can permanently delete your Fila account and all of its data from
-        within the Fila app on iPhone or Android.
+        the Fila app on iPhone or Android, or from Fila on the web.
       </p>
 
       <h2 style={sectionTitle}>To delete your account</h2>
+      <h3 style={platformTitle}>In the iPhone or Android app</h3>
       <ol style={steps}>
         <li>Open Fila and sign in.</li>
         <li>
@@ -36,9 +44,34 @@ export function HelpDeleteAccount() {
         </li>
       </ol>
 
+      <h3 style={platformTitle}>On the web</h3>
+      <ol style={steps}>
+        <li>Sign in to Fila in your web browser.</li>
+        <li>
+          Open the account menu:
+          <ul style={{ ...list, margin: "8px 0 0" }}>
+            <li>
+              On a computer: in the left sidebar, click{" "}
+              <strong>Account</strong> (just below your name).
+            </li>
+            <li>
+              On a phone or small window: tap the menu icon (☰) in the top
+              bar, then tap <strong>Account</strong>.
+            </li>
+          </ul>
+        </li>
+        <li>
+          Select <strong>Delete account</strong>.
+        </li>
+        <li>Enter your password.</li>
+        <li>
+          Click <strong>Delete my account</strong>.
+        </li>
+      </ol>
+
       <h2 style={sectionTitle}>What gets deleted</h2>
       <p style={body}>
-        When you delete your account, Fila immediately and permanently deletes
+        Wherever you delete it from, Fila immediately and permanently deletes
         your account and all of its data. There is no waiting period, and
         deleted data cannot be recovered. This includes:
       </p>
@@ -51,12 +84,11 @@ export function HelpDeleteAccount() {
         </li>
         <li>Your appointments and care team</li>
         <li>Reports you generated</li>
-        <li>Any links you shared to a report, which stop working</li>
+        <li>Any links you shared, which stop working</li>
       </ul>
       <p style={body}>
-        Afterwards you are signed out and see a message saying your account
-        and all of its data have been deleted. To use Fila again you would need
-        to create a new account.
+        Afterwards you are signed out. To use Fila again you
+        would need to create a new account.
       </p>
     </HelpLayout>
   );
