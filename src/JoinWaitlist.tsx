@@ -38,7 +38,7 @@ export function JoinWaitlist() {
                     color: "transparent",
                   }}
                 >
-                  Fila.
+                  My&nbsp;Fila.
                 </span>
               </>
             }

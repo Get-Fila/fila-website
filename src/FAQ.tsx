@@ -3,24 +3,24 @@ import { IconChevronDown } from "@tabler/icons-react";
 
 const faqs = [
   {
-    q: "Does Fila replace my healthcare provider?",
-    a: "No. Fila is designed to work alongside your providers and care team, not replace them. It helps you stay organized and prepared for appointments. Medical decisions still happen with your provider.",
+    q: "Does My Fila replace my healthcare provider?",
+    a: "No. My Fila is designed to work alongside your providers and care team, not replace them. It helps you stay organized and prepared for appointments. Medical decisions still happen with your provider.",
   },
   {
     q: "Can I automatically connect my medical records?",
-    a: "Right now, Fila supports manual record uploads. We're actively working on direct integrations with electronic health record (EHR) systems so your records can sync automatically in the future.",
+    a: "Right now, My Fila supports manual record uploads. We're actively working on direct integrations with electronic health record (EHR) systems so your records can sync automatically in the future.",
   },
   {
     q: "Can I connect my wearable?",
-    a: "Not yet, but wearable integration is on our roadmap. We want Fila to eventually bring together everything from lab results to daily activity data in one place.",
+    a: "Not yet, but wearable integration is on our roadmap. We want My Fila to eventually bring together everything from lab results to daily activity data in one place.",
   },
   {
-    q: "How is Fila different from using AI assistants?",
-    a: "General AI assistants don't retain your health history between conversations. Fila builds and stores a comprehensive record of your health information so it's there whenever you need it. Your data stays secure and is never used to train the underlying AI model, unlike many other apps.",
+    q: "How is My Fila different from using AI assistants?",
+    a: "General AI assistants don't retain your health history between conversations. My Fila builds and stores a comprehensive record of your health information so it's there whenever you need it. Your data stays secure and is never used to train the underlying AI model, unlike many other apps.",
   },
   {
     q: "Is my data secure?",
-    a: "Yes. Fila is built with HIPAA-grade privacy and security practices, your data is encrypted, and everyone on the My Fila team is HIPAA-certified.",
+    a: "Yes. My Fila is built with HIPAA-grade privacy and security practices, your data is encrypted, and everyone on the My Fila team is HIPAA-certified.",
   },
 ];
 

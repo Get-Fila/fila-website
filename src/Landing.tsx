@@ -123,7 +123,7 @@ export function Landing() {
                   color: "transparent",
                 }}
               >
-                but Fila is.
+                but My&nbsp;Fila is.
               </span>
             </h1>
             <p
@@ -137,7 +137,7 @@ export function Landing() {
                 animation: "filaUp 0.7s cubic-bezier(0.16,1,0.3,1) 0.16s both",
               }}
             >
-              Fila is an AI companion that helps you navigate a broken system
+              My Fila is an AI companion that helps you navigate a broken system
               by coaching you to advocate for yourself at every visit.
             </p>
 

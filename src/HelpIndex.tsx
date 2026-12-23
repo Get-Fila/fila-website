@@ -3,13 +3,13 @@ import { HelpLayout, h1, lede, body } from "./HelpLayout";
 const ARTICLES = [
   {
     href: "/help/delete-account/",
-    title: "Delete Your Fila Account",
+    title: "Delete Your My Fila Account",
     summary:
-      "Permanently delete your Fila account and all of its data from within the app.",
+      "Permanently delete your My Fila account and all of its data from within the app.",
   },
   {
     href: "/help/delete-records/",
-    title: "Delete Individual Records and Data in Fila",
+    title: "Delete Individual Records and Data in My Fila",
     summary:
       "Remove a single health record, or one entry in your chart, without deleting your whole account.",
   },
@@ -31,7 +31,7 @@ export function HelpIndex() {
     <HelpLayout showBack={false}>
       <h1 style={h1}>Help Center</h1>
       <p style={lede}>
-        Guides for managing your account and your health data in Fila.
+        Guides for managing your account and your health data in My Fila.
       </p>
 
       {ARTICLES.map((a) => (

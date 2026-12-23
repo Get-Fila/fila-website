@@ -68,7 +68,7 @@ const ROWS: { data: string; app: React.ReactNode; web: React.ReactNode }[] = [
     app: (
       <>
         Chart → <strong>Medications</strong>. If you&rsquo;re still taking it,
-        Fila asks whether you stopped taking it: tap{" "}
+        My Fila asks whether you stopped taking it: tap{" "}
         <strong>Discontinue</strong> to keep it in your history as a past
         medication, or <strong>Delete</strong> to remove it.
       </>
@@ -202,10 +202,10 @@ function EntryTable({
 export function HelpDeleteRecords() {
   return (
     <HelpLayout>
-      <h1 style={h1}>Delete Individual Records and Data in Fila</h1>
+      <h1 style={h1}>Delete Individual Records and Data in My Fila</h1>
       <p style={lede}>
         You don&rsquo;t have to delete your whole account to remove information
-        from Fila. You can delete an individual health record, and you can
+        from My Fila. You can delete an individual health record, and you can
         delete individual entries in your health history (a medication,
         condition, appointment, report and so on), in the iPhone or Android
         app or on the web. Deletions are permanent.
@@ -214,7 +214,7 @@ export function HelpDeleteRecords() {
       <h2 style={sectionTitle}>Delete a health record</h2>
       <p style={body}>
         A record is a document you uploaded, such as a lab report or visit
-        summary. When you upload a record, Fila also reads health information
+        summary. When you upload a record, My Fila also reads health information
         from it: test results, conditions, medications, imaging, and providers.
         When you delete a record you choose whether that information goes too:
       </p>
@@ -226,7 +226,7 @@ export function HelpDeleteRecords() {
         <li>
           <strong>Record and data:</strong> deletes the document and the test
           results, conditions, medications and imaging that came from it, along
-          with any provider Fila added from it who isn&rsquo;t linked to
+          with any provider My Fila added from it who isn&rsquo;t linked to
           another record or an appointment.
         </li>
       </ul>
@@ -234,7 +234,7 @@ export function HelpDeleteRecords() {
       <h3 style={platformTitle}>In the iPhone or Android app</h3>
       <ol style={steps}>
         <li>
-          Open Fila and tap <strong>Chart</strong> at the bottom of the screen.
+          Open My Fila and tap <strong>Chart</strong> at the bottom of the screen.
         </li>
         <li>
           Tap <strong>Records</strong>, then tap the record you want to delete.
@@ -251,7 +251,7 @@ export function HelpDeleteRecords() {
       <h3 style={platformTitle}>On the web</h3>
       <ol style={steps}>
         <li>
-          Sign in to Fila in your web browser and go to{" "}
+          Sign in to My Fila in your web browser and go to{" "}
           <strong>Records</strong>.
         </li>
         <li>Find the record and click the trash icon on its row.</li>
@@ -275,14 +275,14 @@ export function HelpDeleteRecords() {
       <p style={body}>
         Deleting an entry removes only that entry. The record it came from and
         other entries stay in place. If an entry came from one of your records,
-        deleting it also stops Fila from adding it back the next time your
+        deleting it also stops My Fila from adding it back the next time your
         records are read.
       </p>
 
       <h3 style={platformTitle}>In the iPhone or Android app</h3>
       <ol style={steps}>
         <li>
-          Open Fila and tap <strong>Chart</strong> at the bottom of the screen.
+          Open My Fila and tap <strong>Chart</strong> at the bottom of the screen.
         </li>
         <li>Tap the section the entry is in (see the table below).</li>
         <li>
@@ -300,7 +300,7 @@ export function HelpDeleteRecords() {
 
       <h3 style={platformTitle}>On the web</h3>
       <p style={body}>
-        Sign in to Fila in your web browser. Each kind of entry is on its own
+        Sign in to My Fila in your web browser. Each kind of entry is on its own
         page:
       </p>
 
@@ -311,7 +311,7 @@ export function HelpDeleteRecords() {
         immediately and can&rsquo;t be undone, so make sure you have the right
         entry before you confirm. A care team member with appointments
         can&rsquo;t be deleted, because every appointment needs a provider;
-        Fila offers to archive them instead.
+        My Fila offers to archive them instead.
       </p>
 
       <h2 style={sectionTitle}>Links you shared</h2>
