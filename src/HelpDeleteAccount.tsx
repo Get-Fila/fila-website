@@ -18,16 +18,16 @@ const platformTitle: React.CSSProperties = {
 export function HelpDeleteAccount() {
   return (
     <HelpLayout>
-      <h1 style={h1}>Delete Your Fila Account</h1>
+      <h1 style={h1}>Delete Your My Fila Account</h1>
       <p style={lede}>
-        You can permanently delete your Fila account and all of its data from
-        the Fila app on iPhone or Android, or from Fila on the web.
+        You can permanently delete your My Fila account and all of its data from
+        the My Fila app on iPhone or Android, or from My Fila on the web.
       </p>
 
       <h2 style={sectionTitle}>To delete your account</h2>
       <h3 style={platformTitle}>In the iPhone or Android app</h3>
       <ol style={steps}>
-        <li>Open Fila and sign in.</li>
+        <li>Open My Fila and sign in.</li>
         <li>
           Tap the menu icon (☰) at the top left of the screen to open the
           menu.
@@ -46,7 +46,7 @@ export function HelpDeleteAccount() {
 
       <h3 style={platformTitle}>On the web</h3>
       <ol style={steps}>
-        <li>Sign in to Fila in your web browser.</li>
+        <li>Sign in to My Fila in your web browser.</li>
         <li>
           Open the account menu:
           <ul style={{ ...list, margin: "8px 0 0" }}>
@@ -71,7 +71,7 @@ export function HelpDeleteAccount() {
 
       <h2 style={sectionTitle}>What gets deleted</h2>
       <p style={body}>
-        Wherever you delete it from, Fila immediately and permanently deletes
+        Wherever you delete it from, My Fila immediately and permanently deletes
         your account and all of its data. There is no waiting period, and
         deleted data cannot be recovered. This includes:
       </p>
@@ -87,7 +87,7 @@ export function HelpDeleteAccount() {
         <li>Any links you shared, which stop working</li>
       </ul>
       <p style={body}>
-        Afterwards you are signed out. To use Fila again you
+        Afterwards you are signed out. To use My Fila again you
         would need to create a new account.
       </p>
     </HelpLayout>

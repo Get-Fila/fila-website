@@ -15,7 +15,7 @@ const team = [
     story: [
       "At 19, Rachel was diagnosed with PCOS. Surgery to remove cysts didn't fix the pain, but when she told her provider, the provider suggested she was drug-seeking.",
       "7 years later, another surgery revealed endometriosis, which had been there the whole time, but her provider dismissed her.",
-      "That wasn't the only time the system let her down. For over a decade, she was chasing answers for chronic fatigue and inflammation while every provider told her she was the picture of health, but she knew something was missed, so she built the first version of Fila for herself. It surfaced patterns that led to her obstructive sleep apnea diagnosis.",
+      "That wasn't the only time the system let her down. For over a decade, she was chasing answers for chronic fatigue and inflammation while every provider told her she was the picture of health, but she knew something was missed, so she built the first version of My Fila for herself. It surfaced patterns that led to her obstructive sleep apnea diagnosis.",
     ],
   },
   {
@@ -26,7 +26,7 @@ const team = [
       "Sylvana has spent most of her career building technology in education, making complicated things easier to understand and navigate.",
       "But healthcare is one place where being informed can feel almost impossible. She watched both of her parents spend years trying to get answers about their health. They put in the time, asked questions, saw different providers, and tried to understand what was happening. And yet, they were often left with more questions, anxiety, and uncertainty.",
       "People shouldn't need to become healthcare experts to advocate for themselves. They need tools that can help them understand their own health and walk into the room feeling informed, prepared, and capable.",
-      "That's why Sylvana joined Rachel to build Fila.",
+      "That's why Sylvana joined Rachel to build My Fila.",
     ],
   },
 ];
@@ -35,12 +35,12 @@ const values = [
   {
     icon: IconHeartHandshake,
     title: "Built for patients by patients",
-    desc: "Fila started from a simple frustration: healthcare moves fast, and patients are left to keep up on their own. We're building the companion we wished we had.",
+    desc: "My Fila started from a simple frustration: healthcare moves fast, and patients are left to keep up on their own. We're building the companion we wished we had.",
   },
   {
     icon: IconShieldCheck,
     title: "Privacy first",
-    desc: "Your health data is yours. Fila is built with HIPAA-grade privacy and security practices from the ground up, not bolted on afterward.",
+    desc: "Your health data is yours. My Fila is built with HIPAA-grade privacy and security practices from the ground up, not bolted on afterward.",
   },
   {
     icon: IconUsersGroup,
@@ -96,7 +96,7 @@ export function About() {
               }}
             >
               We know firsthand how complicated healthcare can be, so we
-              built Fila to change that.
+              built My&nbsp;Fila to change that.
             </h1>
             <p
               style={{
@@ -127,7 +127,7 @@ export function About() {
                 animation: "filaUp 0.7s cubic-bezier(0.16,1,0.3,1) 0.12s both",
               }}
             >
-              Fila puts patients back at the center, giving them the tools to
+              My Fila puts patients back at the center, giving them the tools to
               own their health history and take control of their care.
             </p>
           </div>
@@ -229,7 +229,7 @@ export function About() {
                 margin: "0 0 48px",
               }}
             >
-              The people building Fila are the same people who once needed it.
+              The people building My Fila are the same people who once needed it.
             </p>
 
             <div style={{ display: "flex", flexDirection: "column", gap: 56 }}>

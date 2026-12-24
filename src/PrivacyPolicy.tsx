@@ -204,7 +204,7 @@ export function PrivacyPolicy() {
           <ul style={list}>
             <li>
               <a href="/help/delete-account/" style={link}>
-                Delete your Fila account
+                Delete your My Fila account
               </a>{" "}
               — permanently removes your account and all associated data,
               immediately and without a waiting period.
